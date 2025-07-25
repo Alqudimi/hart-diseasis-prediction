@@ -26,7 +26,7 @@
 1. **استنساخ المستودع:**
 
    ```bash
-   git clone <رابط المستودع>
+   git clone https://github.com/Alqudimi/hart-diseasis-prediction.git
    cd ml_heart_disease_project
    ```
 2. **تثبيت المتطلبات:**
